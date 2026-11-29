@@ -932,7 +932,8 @@ const TRACKING_DATA = [
   { date:"2026-11-25", wti:84.12, subWk:573.5, execCum:46188.5, scenario:"alivio" },
   { date:"2026-11-26", wti:84.91, subWk:573.5, execCum:46188.5, scenario:"alivio" },
   { date:"2026-11-27", wti:83.08, subWk:573.5, execCum:46188.5, scenario:"alivio" },
-  { date:"2026-11-28", wti:83.08, subWk:402.4, execCum:46590.9, scenario:"alivio" }
+  { date:"2026-11-28", wti:83.08, subWk:402.4, execCum:46590.9, scenario:"alivio" },
+  { date:"2026-11-29", wti:83.08, subWk:402.4, execCum:46590.9, scenario:"alivio" }
 ];
 
 const MESES_ES = ["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
@@ -1093,17 +1094,17 @@ const REGIONAL_DATA = [
     ene:4.39, cur:5.07, prev:null, changed:false,
     narrativa:"Por el Decreto 1305/2026, los aumentos del impuesto a los combustibles previstos para el 1 de noviembre se aplicarán desde el 1 de diciembre de 2026. El gobierno posterga así la actualización tributaria sobre naftas y gasoil." },
   { pais:"Uruguay",     iso:"uy", tipo:"No productor", subsidio:true, subDesc:"Precios mantenidos por el Ejecutivo",
-    ene:7.56, cur:7.19, prev:null, changed:false,
+    ene:7.56, cur:7.18, prev:null, changed:false,
     narrativa:"El Poder Ejecutivo mantuvo sin cambios los precios de todos los combustibles en noviembre. La nafta súper queda en $90,45 por litro, el gasoil 50S en $62,79 y el supergás en $93,56 por kilo." },
   { pais:"Paraguay",    iso:"py", tipo:"No productor", subsidio:true, subDesc:"Rebaja del ISC al gasoil",
     ene:3.33, cur:4.86, prev:null, changed:true,
     narrativa:"El 13 de noviembre el gobierno de Pedro Alliana informó una baja de G. 300 por litro en los combustibles de Petropar y una reducción del 50% del ISC al gasoil. El 27 de noviembre el kilo de gas doméstico bajó de G. 7.374 a G. 6.734." },
   { pais:"Brasil",      iso:"br", tipo:"Productor",    subsidio:true,  subDesc:"Subsidio al diésel importado",
-    ene:4.77, cur:4.6, prev:null, changed:false,
+    ene:4.77, cur:4.59, prev:null, changed:false,
     narrativa:"El gobierno federal decidió no renovar el subsidio adicional de R$ 1,40 por litro al diésel importado, que terminó el 12 de noviembre. En la semana del 8 al 14 de noviembre el diésel S10 costó en promedio R$ 7,29 por litro." }
 ];
 
-const REGIONAL_UPDATED = "28 nov 2026";
+const REGIONAL_UPDATED = "29 nov 2026";
 const NARRATIVAS_UPDATED = "27 nov 2026";   // Textos de cada país: los carga el HUB cada viernes
 
 function flagImg(iso, pais) {
