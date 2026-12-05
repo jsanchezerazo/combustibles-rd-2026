@@ -1073,12 +1073,12 @@ const REGIONAL_DATA = [
   { pais:"Haití",       iso:"ht", tipo:"No productor", subsidio:false, subDesc:null,
     ene:4.24, cur:4.28, prev:null, changed:false,
     narrativa:"No se registran anuncios oficiales sobre el precio de los combustibles en las fuentes revisadas de los últimos 30 días." },
-  { pais:"Rep. Dom.",   iso:"do", tipo:"No productor", subsidio:true,  subDesc:"Congelamiento semanal con subsidio",
+  { pais:"Rep. Dom.",   iso:"do", tipo:"No productor", subsidio:true,  subDesc:"Congelamiento con subsidio semanal",
     ene:4.59, cur:4.8, prev:null, changed:true, esRD:true,
-    narrativa:"El MICM destinó RD$573,5 millones para mantener congelados los combustibles del 21 al 27 de noviembre. La premium queda en RD$362,10 por galón, la regular en RD$317,50 y el gasoil regular en RD$270,80. El subsidio acumulado de 2026 llega a RD$46.188 millones, frente a RD$23.748 millones asignados para el año." },
-  { pais:"Colombia",    iso:"co", tipo:"Productor",    subsidio:true, subDesc:"Precio mantenido por el Gobierno",
+    narrativa:"El Ministerio de Industria, Comercio y Mipymes destinó RD$514.6 millones al subsidio de los combustibles de la semana del 5 al 11 de diciembre de 2026. El acumulado del año llega a RD$47,106 millones. Esa cifra supera los RD$23,748 millones asignados para 2026, que incluyen RD$13,748 millones del presupuesto y RD$10,000 millones reasignados en marzo." },
+  { pais:"Colombia",    iso:"co", tipo:"Productor",    subsidio:false, subDesc:null,
     ene:4.49, cur:4.45, prev:null, changed:true,
-    narrativa:"El Gobierno confirmó que la gasolina corriente y el ACPM se mantienen sin cambios en noviembre. El precio promedio en 13 ciudades es $15.886 por galón de gasolina y $11.320 por galón de ACPM, por decisión de los ministerios de Minas y de Hacienda." },
+    narrativa:"No se registran anuncios oficiales sobre el precio de los combustibles en las fuentes revisadas de los últimos 30 días." },
   { pais:"Venezuela",   iso:"ve", tipo:"Productor",    subsidio:false,  subDesc:null,
     ene:0.04, cur:0.04, prev:null, changed:false, nc:true,
     narrativa:"No se registran anuncios oficiales sobre el precio de los combustibles en las fuentes revisadas de los últimos 30 días." },
@@ -1094,12 +1094,12 @@ const REGIONAL_DATA = [
   { pais:"Chile",       iso:"cl", tipo:"No productor", subsidio:true, subDesc:"Congelamiento de precios hasta abril",
     ene:4.93, cur:5.67, prev:null, changed:true,
     narrativa:"El 10 de noviembre el gobierno ratificó una sexta alza consecutiva de $40 por litro desde el 12 de noviembre, y el presidente José Antonio Kast anunció la urgencia de la «Ley Frenazo», con un techo de $20 a las variaciones. Según Infobae, el gobierno congeló los precios hasta abril de 2027, con el diésel en unos USD 1,48 por litro." },
-  { pais:"Argentina",   iso:"ar", tipo:"Productor",    subsidio:true, subDesc:"Impuesto a los combustibles diferido",
+  { pais:"Argentina",   iso:"ar", tipo:"Productor",    subsidio:false, subDesc:null,
     ene:4.39, cur:5.02, prev:null, changed:true,
-    narrativa:"Por el Decreto 1305/2026, los aumentos del impuesto a los combustibles previstos para el 1 de noviembre se aplicarán desde el 1 de diciembre de 2026. El gobierno posterga así la actualización tributaria sobre naftas y gasoil." },
-  { pais:"Uruguay",     iso:"uy", tipo:"No productor", subsidio:true, subDesc:"Precios mantenidos por el Ejecutivo",
+    narrativa:"No se registran anuncios oficiales sobre el precio de los combustibles en las fuentes revisadas de los últimos 30 días." },
+  { pais:"Uruguay",     iso:"uy", tipo:"No productor", subsidio:false, subDesc:null,
     ene:7.56, cur:7.12, prev:null, changed:true,
-    narrativa:"El Poder Ejecutivo mantuvo sin cambios los precios de todos los combustibles en noviembre. La nafta súper queda en $90,45 por litro, el gasoil 50S en $62,79 y el supergás en $93,56 por kilo." },
+    narrativa:"No se registran anuncios oficiales sobre el precio de los combustibles en las fuentes revisadas de los últimos 30 días." },
   { pais:"Paraguay",    iso:"py", tipo:"No productor", subsidio:true, subDesc:"Rebaja del ISC al gasoil",
     ene:3.33, cur:4.9, prev:null, changed:true,
     narrativa:"El 13 de noviembre el gobierno de Pedro Alliana informó una baja de G. 300 por litro en los combustibles de Petropar y una reducción del 50% del ISC al gasoil. El 27 de noviembre el kilo de gas doméstico bajó de G. 7.374 a G. 6.734." },
@@ -1109,7 +1109,7 @@ const REGIONAL_DATA = [
 ];
 
 const REGIONAL_UPDATED = "04 dic 2026";
-const NARRATIVAS_UPDATED = "27 nov 2026";   // Textos de cada país: los carga el HUB cada viernes
+const NARRATIVAS_UPDATED = "4 dic 2026";   // Textos de cada país: los carga el HUB cada viernes
 
 function flagImg(iso, pais) {
   return `<img src="https://flagcdn.com/20x15/${iso}.png" width="20" height="15" alt="" title="${pais}" class="flag-img">`;
