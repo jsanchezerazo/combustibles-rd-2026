@@ -937,7 +937,8 @@ const TRACKING_DATA = [
   { date:"2026-11-30", wti:82.54, subWk:402.4, execCum:46590.9, scenario:"alivio" },
   { date:"2026-12-02", wti:87.58, subWk:402.4, execCum:46590.9, scenario:"base" },
   { date:"2026-12-03", wti:85.05, subWk:402.4, execCum:46590.9, scenario:"base" },
-  { date:"2026-12-04", wti:83.09, subWk:402.4, execCum:46590.9, scenario:"alivio" }
+  { date:"2026-12-04", wti:83.09, subWk:402.4, execCum:46590.9, scenario:"alivio" },
+  { date:"2026-12-05", wti:83.15, subWk:514.6, execCum:47105.5, scenario:"alivio" }
 ];
 
 const MESES_ES = ["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
@@ -1044,7 +1045,7 @@ renderTracking();
 // ─────────────────────────────────────────────────────────────
 const REGIONAL_DATA = [
   { pais:"México",      iso:"mx", tipo:"Productor",    subsidio:false,  subDesc:null,
-    ene:5.18, cur:5.44, prev:null, changed:true,
+    ene:5.18, cur:5.41, prev:null, changed:true,
     narrativa:"No se registran anuncios oficiales sobre el precio de los combustibles en las fuentes revisadas de los últimos 30 días." },
   { pais:"Guatemala",   iso:"gt", tipo:"No productor", subsidio:true, subDesc:"Exoneración de impuestos hasta 30/06/2027",
     ene:3.52, cur:5.03, prev:null, changed:false,
@@ -1077,7 +1078,7 @@ const REGIONAL_DATA = [
     ene:4.59, cur:4.8, prev:null, changed:true, esRD:true,
     narrativa:"El Ministerio de Industria, Comercio y Mipymes destinó RD$514.6 millones al subsidio de los combustibles de la semana del 5 al 11 de diciembre de 2026. El acumulado del año llega a RD$47,106 millones. Esa cifra supera los RD$23,748 millones asignados para 2026, que incluyen RD$13,748 millones del presupuesto y RD$10,000 millones reasignados en marzo." },
   { pais:"Colombia",    iso:"co", tipo:"Productor",    subsidio:false, subDesc:null,
-    ene:4.49, cur:4.45, prev:null, changed:true,
+    ene:4.49, cur:4.46, prev:null, changed:true,
     narrativa:"No se registran anuncios oficiales sobre el precio de los combustibles en las fuentes revisadas de los últimos 30 días." },
   { pais:"Venezuela",   iso:"ve", tipo:"Productor",    subsidio:false,  subDesc:null,
     ene:0.04, cur:0.04, prev:null, changed:false, nc:true,
@@ -1092,23 +1093,23 @@ const REGIONAL_DATA = [
     ene:3.79, cur:2.21, prev:null, changed:false,
     narrativa:"El diésel pasó a Bs 20,57 por litro desde el 24 de noviembre, y la ANH lo presentó como una medida para <strong>'sincerar el precio del diésel oil regulado respecto a su paridad en el mercado'</strong>. El 26 de noviembre el vocero José Luis Gálvez dijo que no hay posibilidad de volver a subvencionar el diésel." },
   { pais:"Chile",       iso:"cl", tipo:"No productor", subsidio:true, subDesc:"Congelamiento de precios hasta abril",
-    ene:4.93, cur:5.67, prev:null, changed:true,
+    ene:4.93, cur:5.64, prev:null, changed:true,
     narrativa:"El 10 de noviembre el gobierno ratificó una sexta alza consecutiva de $40 por litro desde el 12 de noviembre, y el presidente José Antonio Kast anunció la urgencia de la «Ley Frenazo», con un techo de $20 a las variaciones. Según Infobae, el gobierno congeló los precios hasta abril de 2027, con el diésel en unos USD 1,48 por litro." },
   { pais:"Argentina",   iso:"ar", tipo:"Productor",    subsidio:false, subDesc:null,
-    ene:4.39, cur:5.02, prev:null, changed:true,
+    ene:4.39, cur:5.01, prev:null, changed:true,
     narrativa:"No se registran anuncios oficiales sobre el precio de los combustibles en las fuentes revisadas de los últimos 30 días." },
   { pais:"Uruguay",     iso:"uy", tipo:"No productor", subsidio:false, subDesc:null,
-    ene:7.56, cur:7.12, prev:null, changed:true,
+    ene:7.56, cur:7.13, prev:null, changed:true,
     narrativa:"No se registran anuncios oficiales sobre el precio de los combustibles en las fuentes revisadas de los últimos 30 días." },
   { pais:"Paraguay",    iso:"py", tipo:"No productor", subsidio:true, subDesc:"Rebaja del ISC al gasoil",
-    ene:3.33, cur:4.9, prev:null, changed:true,
+    ene:3.33, cur:4.91, prev:null, changed:true,
     narrativa:"El 13 de noviembre el gobierno de Pedro Alliana informó una baja de G. 300 por litro en los combustibles de Petropar y una reducción del 50% del ISC al gasoil. El 27 de noviembre el kilo de gas doméstico bajó de G. 7.374 a G. 6.734." },
   { pais:"Brasil",      iso:"br", tipo:"Productor",    subsidio:true,  subDesc:"Subsidio al diésel importado",
-    ene:4.77, cur:4.57, prev:null, changed:true,
+    ene:4.77, cur:4.52, prev:null, changed:true,
     narrativa:"El gobierno federal decidió no renovar el subsidio adicional de R$ 1,40 por litro al diésel importado, que terminó el 12 de noviembre. En la semana del 8 al 14 de noviembre el diésel S10 costó en promedio R$ 7,29 por litro." }
 ];
 
-const REGIONAL_UPDATED = "04 dic 2026";
+const REGIONAL_UPDATED = "05 dic 2026";
 const NARRATIVAS_UPDATED = "4 dic 2026";   // Textos de cada país: los carga el HUB cada viernes
 
 function flagImg(iso, pais) {
