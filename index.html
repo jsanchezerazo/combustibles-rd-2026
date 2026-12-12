@@ -943,7 +943,8 @@ const TRACKING_DATA = [
   { date:"2026-12-07", wti:80.95, subWk:514.6, execCum:47105.5, scenario:"alivio" },
   { date:"2026-12-08", wti:82.28, subWk:514.6, execCum:47105.5, scenario:"alivio" },
   { date:"2026-12-09", wti:81.92, subWk:514.6, execCum:47105.5, scenario:"alivio" },
-  { date:"2026-12-11", wti:79.7, subWk:514.6, execCum:47105.5, scenario:"alivio" }
+  { date:"2026-12-11", wti:79.7, subWk:514.6, execCum:47105.5, scenario:"alivio" },
+  { date:"2026-12-12", wti:77.2, subWk:366.2, execCum:47500.0, scenario:"alivio" }
 ];
 
 const MESES_ES = ["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
@@ -1050,7 +1051,7 @@ renderTracking();
 // ─────────────────────────────────────────────────────────────
 const REGIONAL_DATA = [
   { pais:"México",      iso:"mx", tipo:"Productor",    subsidio:true,  subDesc:"Acuerdo de tope con gasolineras",
-    ene:5.18, cur:5.37, prev:null, changed:false,
+    ene:5.18, cur:5.38, prev:null, changed:false,
     narrativa:"La presidenta Claudia Sheinbaum defendió el 7 de diciembre un gasto cercano a 80.000 millones de pesos (unos US$4.052 millones) en subsidios a los combustibles durante 2026. Según Crónica, el gobierno y la mayoría de las gasolineras acordaron mantener la gasolina regular por debajo de 24 pesos por litro y el diésel por debajo de 27 pesos." },
   { pais:"Guatemala",   iso:"gt", tipo:"No productor", subsidio:true, subDesc:"Exoneración de impuestos hasta 30/06/2027",
     ene:3.52, cur:5.03, prev:null, changed:false,
@@ -1083,7 +1084,7 @@ const REGIONAL_DATA = [
     ene:4.59, cur:4.75, prev:null, changed:false, esRD:true,
     narrativa:"El gobierno congeló los principales combustibles del 12 al 18 de diciembre y el MICM destinó RD$366.2 millones al subsidio de esa semana. El acumulado de 2026 llega a RD$47,500 millones, por encima de los RD$23,748 millones asignados para el año (RD$13,748 millones del presupuesto y RD$10,000 millones reasignados en marzo)." },
   { pais:"Colombia",    iso:"co", tipo:"Productor",    subsidio:true, subDesc:"Congelamiento con costo en el Fepc",
-    ene:4.49, cur:4.4, prev:null, changed:true,
+    ene:4.49, cur:4.41, prev:null, changed:true,
     narrativa:"Los ministerios de Minas y Hacienda mantienen congelados los precios de la gasolina corriente y el ACPM durante diciembre, y en enero de 2027 se revisará la política de precios. Según La Silla Vacía, el costo fiscal lo asume el Fepc. En Bogotá el galón de gasolina cuesta $16.331." },
   { pais:"Venezuela",   iso:"ve", tipo:"Productor",    subsidio:true,  subDesc:"Gasolina subsidiada",
     ene:0.04, cur:0.04, prev:null, changed:false, nc:true,
@@ -1092,29 +1093,29 @@ const REGIONAL_DATA = [
     ene:2.67, cur:3.02, prev:null, changed:false,
     narrativa:"El presidente Daniel Noboa anunció una baja de cuatro centavos por galón en la Extra, la Ecopaís y el diésel desde el 12 de diciembre. Extra y Ecopaís quedan en US$3,08 y el diésel en US$3,02. Según El Universo, la baja responde al sistema de bandas." },
   { pais:"Perú",        iso:"pe", tipo:"Productor",    subsidio:false, subDesc:null,
-    ene:4.44, cur:6.07, prev:null, changed:false,
+    ene:4.44, cur:6.09, prev:null, changed:false,
     narrativa:"El 19 de noviembre Infobae reportó una declaratoria de emergencia en el abastecimiento de combustibles, vinculada al fenómeno de El Niño. La nota recoge alzas en grifos, con el GLP a S/8,39 frente a S/6 a S/6,50 semanas antes." },
   { pais:"Bolivia",     iso:"bo", tipo:"Productor",    subsidio:true, subDesc:"Rebaja temporal del diésel",
     ene:3.79, cur:2.17, prev:null, changed:true,
     narrativa:"El gobierno acordó con el transporte bajar el diésel a Bs 17,90 por litro durante tres meses, tras un paro. El acuerdo dice: <strong>'El Gobierno asume el compromiso de gestionar, hasta el viernes 11 de diciembre, la modificación del Decreto Supremo 5716'</strong>. El 30 de noviembre la ANH ya había bajado el diésel a Bs 18,86." },
   { pais:"Chile",       iso:"cl", tipo:"No productor", subsidio:true, subDesc:"Techo de precios hasta abril 2027",
-    ene:4.93, cur:5.66, prev:null, changed:true,
+    ene:4.93, cur:5.59, prev:null, changed:true,
     narrativa:"El Senado aprobó por unanimidad el proyecto del gobierno de Kast que fija techos a los precios de gasolinas y diésel hasta el 7 de abril de 2027 e incluye un paquete de alivio al transporte, tras un paro de camioneros. Antes, el gobierno neutralizó el Mepco y hubo una sexta alza consecutiva en noviembre." },
   { pais:"Argentina",   iso:"ar", tipo:"Productor",    subsidio:true, subDesc:"Postergación del impuesto a combustibles",
-    ene:4.39, cur:4.99, prev:null, changed:false,
+    ene:4.39, cur:4.98, prev:null, changed:false,
     narrativa:"Un decreto publicado el 30 de noviembre posterga hasta el 1 de enero de 2027 la suba de impuestos a la nafta y el gasoil. El ajuste pendiente para diciembre era de $304,7 por litro en naftas y $136,1 en gasoil." },
   { pais:"Uruguay",     iso:"uy", tipo:"No productor", subsidio:true, subDesc:"Gasoil congelado",
     ene:7.56, cur:7.03, prev:null, changed:true,
     narrativa:"El Poder Ejecutivo, mediante el MEF y el MIEM, bajó 3,8 % la nafta Súper desde el 1 de diciembre y mantuvo sin cambio el gasoil y el resto de los combustibles. Según Ámbito, el congelamiento del gasoil evita una suba de unos $13 por litro." },
   { pais:"Paraguay",    iso:"py", tipo:"No productor", subsidio:true, subDesc:"ISC al diésel en 0 %",
-    ene:3.33, cur:4.92, prev:null, changed:true,
+    ene:3.33, cur:4.94, prev:null, changed:true,
     narrativa:"El presidente Pedro Alliana anunció una rebaja de G. 300 por litro en los dos diésel de Petropar y de G. 600 por kilo en el GLP. Según ABC Color, el ISC al diésel quedó en 0 % desde el 1 de diciembre." },
   { pais:"Brasil",      iso:"br", tipo:"Productor",    subsidio:true,  subDesc:"Subsidio al diésel importado",
-    ene:4.77, cur:4.49, prev:null, changed:false,
+    ene:4.77, cur:4.46, prev:null, changed:false,
     narrativa:"El gobierno federal decidió no renovar el subsidio adicional de R$ 1,40 por litro al diésel importado, que terminó el 12 de noviembre. En la semana del 8 al 14 de noviembre el diésel S10 costó en promedio R$ 7,29 por litro." }
 ];
 
-const REGIONAL_UPDATED = "11 dic 2026";
+const REGIONAL_UPDATED = "12 dic 2026";
 const NARRATIVAS_UPDATED = "11 dic 2026";   // Textos de cada país: los carga el HUB cada viernes
 
 function flagImg(iso, pais) {
