@@ -254,22 +254,35 @@
    "semanal": 514.6,
    "acumulado": 47105.5,
    "fuente": "https://micm.gob.do/gobierno-congela-precios-de-principales-combustibles-3/ (el MICM dijo RD$46,600.0 millones; no cuadra con la cadena y se usa RD$47,105.5)"
+  },
+  {
+   "inicio": "2026-12-12",
+   "fin": "2026-12-18",
+   "semanal": 366.2,
+   "acumulado": 47500.0,
+   "fuente": "https://micm.gob.do/gobierno-congela-precios-de-principales-combustibles-4/"
   }
  ],
- "textos_al": "2026-12-04",
+ "textos_al": "2026-12-11",
  "hechos_por_pais": {
+  "México": "2026-12-07",
   "Guatemala": "2026-11-18",
-  "Belice": "2026-11-11",
-  "Honduras": "2026-11-16",
-  "El Salvador": "2026-11-24",
-  "Nicaragua": "2026-11-20",
-  "Costa Rica": "2026-11-04",
-  "Panamá": "2026-11-26",
-  "Ecuador": "2026-11-12",
+  "Belice": "2026-12-07",
+  "Honduras": "2026-12-06",
+  "El Salvador": "2026-12-07",
+  "Nicaragua": "2026-12-11",
+  "Costa Rica": "2026-12-03",
+  "Panamá": "2026-12-09",
+  "Rep. Dom.": "2026-12-11",
+  "Colombia": "2026-12-01",
+  "Venezuela": "2026-12-03",
+  "Ecuador": "2026-11-28",
   "Perú": "2026-11-19",
-  "Bolivia": "2026-11-24",
-  "Chile": "2026-11-20",
-  "Paraguay": "2026-11-27",
+  "Bolivia": "2026-12-10",
+  "Chile": "2026-11-18",
+  "Argentina": "2026-11-30",
+  "Uruguay": "2026-12-01",
+  "Paraguay": "2026-12-03",
   "Brasil": "2026-11-12"
  }
 }
