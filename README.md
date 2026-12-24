@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/actualizaci%C3%B3n-diaria%2C_8%3A00_hora_RD-4E7D00?style=flat-square&labelColor=2B3440" alt="Actualización diaria">
+  <img src="https://img.shields.io/badge/actualizaci%C3%B3n-diaria-4E7D00?style=flat-square&labelColor=2B3440" alt="Actualización diaria">
   <img src="https://img.shields.io/badge/presupuesto-RD%2413%2C748M-1F4E8C?style=flat-square&labelColor=2B3440" alt="Presupuesto">
   <img src="https://img.shields.io/badge/escenarios-3-B08A10?style=flat-square&labelColor=2B3440" alt="Escenarios">
 </p>
@@ -29,7 +29,7 @@
 - La semana en que el presupuesto de RD$13,748 millones se agotaría.
 - La zona de sostenibilidad fiscal y el precio a partir del cual el riesgo se vuelve crítico.
 
-Se actualiza solo, todos los días a las 8:00 de la mañana, hora de República Dominicana.
+Se actualiza solo, una vez al día.
 
 ---
 
