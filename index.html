@@ -959,7 +959,8 @@ const TRACKING_DATA = [
   { date:"2026-12-25", wti:80.93, subWk:231.7, execCum:47800.0, scenario:"alivio" },
   { date:"2026-12-26", wti:80.93, subWk:291.0, execCum:48091.0, scenario:"alivio" },
   { date:"2026-12-27", wti:80.63, subWk:291.0, execCum:48091.0, scenario:"alivio" },
-  { date:"2026-12-28", wti:80.13, subWk:291.0, execCum:48091.0, scenario:"alivio" }
+  { date:"2026-12-28", wti:80.13, subWk:291.0, execCum:48091.0, scenario:"alivio" },
+  { date:"2026-12-29", wti:78.91, subWk:291.0, execCum:48091.0, scenario:"alivio" }
 ];
 
 const MESES_ES = ["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
@@ -1066,7 +1067,7 @@ renderTracking();
 // ─────────────────────────────────────────────────────────────
 const REGIONAL_DATA = [
   { pais:"México",      iso:"mx", tipo:"Productor",    subsidio:true,  subDesc:"Estímulo fiscal al IEPS",
-    ene:5.18, cur:5.39, prev:null, changed:false,
+    ene:5.18, cur:5.38, prev:null, changed:false,
     narrativa:"Hacienda reactivó el estímulo fiscal a la gasolina Magna del 26 al 31 de diciembre y subió el del diésel de 3.19 a 3.47 pesos por litro, según Expansión. La cuota de IEPS queda en $6.5392 por litro de gasolina regular y $3.8936 por litro de diésel. La Premium sigue sin apoyo." },
   { pais:"Guatemala",   iso:"gt", tipo:"No productor", subsidio:false, subDesc:null,
     ene:3.52, cur:5.03, prev:null, changed:false,
@@ -1096,10 +1097,10 @@ const REGIONAL_DATA = [
     ene:4.24, cur:4.28, prev:null, changed:false,
     narrativa:"No se registran anuncios oficiales sobre el precio de los combustibles en las fuentes revisadas de los últimos 30 días." },
   { pais:"Rep. Dom.",   iso:"do", tipo:"No productor", subsidio:true,  subDesc:"Congelamiento semanal con subsidio",
-    ene:4.59, cur:4.84, prev:null, changed:false, esRD:true,
+    ene:4.59, cur:4.83, prev:null, changed:false, esRD:true,
     narrativa:"El gobierno congeló los principales combustibles del 12 al 18 de diciembre y el MICM destinó RD$366.2 millones al subsidio de esa semana. El acumulado de 2026 llega a RD$47,500 millones, por encima de los RD$23,748 millones asignados para el año (RD$13,748 millones del presupuesto y RD$10,000 millones reasignados en marzo)." },
   { pais:"Colombia",    iso:"co", tipo:"Productor",    subsidio:true, subDesc:"Congelamiento de gasolina y ACPM",
-    ene:4.49, cur:4.54, prev:null, changed:true,
+    ene:4.49, cur:4.53, prev:null, changed:true,
     narrativa:"Los ministerios de Minas y Energía y de Hacienda anunciaron el 1 de diciembre que la gasolina corriente y el ACPM no subirán en diciembre. El galón de gasolina corriente cuesta $16.331 en Bogotá." },
   { pais:"Venezuela",   iso:"ve", tipo:"Productor",    subsidio:true,  subDesc:"Gasolina subsidiada",
     ene:0.04, cur:0.04, prev:null, changed:false, nc:true,
@@ -1108,29 +1109,29 @@ const REGIONAL_DATA = [
     ene:2.67, cur:3.02, prev:null, changed:false,
     narrativa:"El presidente Daniel Noboa anunció el 28 de noviembre una baja de cuatro centavos por galón desde el 12 de diciembre. Desde esa fecha la gasolina Extra y la Ecopaís cuestan US$3,08 y el diésel premium US$3,02." },
   { pais:"Perú",        iso:"pe", tipo:"Productor",    subsidio:false, subDesc:null,
-    ene:4.44, cur:6.05, prev:null, changed:false,
+    ene:4.44, cur:6.04, prev:null, changed:false,
     narrativa:"El decreto supremo 307-2026-EF, vigente desde el 23 de diciembre, permite desembarcar combustibles aun con deudas ante la Sunat, solo hasta 2027. El Ministerio de Energía y Minas declaró una emergencia de abastecimiento por hasta ocho meses y Osinergmin aprobó medidas excepcionales el 14 de diciembre." },
   { pais:"Bolivia",     iso:"bo", tipo:"Productor",    subsidio:true, subDesc:"Diésel fijado por tres meses",
-    ene:3.79, cur:2.26, prev:null, changed:false,
+    ene:3.79, cur:2.25, prev:null, changed:false,
     narrativa:"Tras diez días de protestas, el gobierno acordó el 9 de diciembre con los choferes fijar el diésel en Bs 17,90 por litro durante tres meses. El 10 de diciembre Infobae informó que el precio volvió a bajar y quedó por debajo de esa referencia." },
   { pais:"Chile",       iso:"cl", tipo:"No productor", subsidio:true, subDesc:"Tope de precios Ley 21.857",
-    ene:4.93, cur:5.72, prev:null, changed:false,
+    ene:4.93, cur:5.71, prev:null, changed:false,
     narrativa:"Enap aplicó el último ajuste del año el 24 de diciembre. La gasolina de 93 sube $7,1 por litro, la de 97 sube $33,5 y el diésel baja $32,9. Hacienda explicó que el alza cabe bajo el tope de la Ley 21.857 y la atribuyó al dólar y a fletes marítimos 66% más altos." },
   { pais:"Argentina",   iso:"ar", tipo:"Productor",    subsidio:true, subDesc:"Impuesto diferido",
     ene:4.39, cur:4.98, prev:null, changed:false,
     narrativa:"El Decreto 1525/2026 postergó, por octava vez consecutiva, la actualización del impuesto a los combustibles líquidos y del impuesto al CO₂. Según Infobae, el precio de la nafta se mantiene fijo gracias al buffer de YPF." },
   { pais:"Uruguay",     iso:"uy", tipo:"No productor", subsidio:false, subDesc:null,
-    ene:7.56, cur:7.03, prev:null, changed:false,
+    ene:7.56, cur:7.02, prev:null, changed:false,
     narrativa:"El Poder Ejecutivo fijó el 30 de noviembre los precios de diciembre. La nafta súper 95 baja 3,8%, de $90,45 a $87,01, y el gasoil y el supergás se mantienen." },
   { pais:"Paraguay",    iso:"py", tipo:"No productor", subsidio:true, subDesc:"Descuento temporal de Petropar",
-    ene:3.33, cur:5.04, prev:null, changed:false,
+    ene:3.33, cur:5.03, prev:null, changed:false,
     narrativa:"El presidente Pedro Alliana anunció el 22 de diciembre un descuento de G. 500 por litro en todos los combustibles de Petropar del 23 al 27 de diciembre. Antes, el 1 de diciembre, el gobierno había anunciado una reducción de combustibles." },
   { pais:"Brasil",      iso:"br", tipo:"Productor",    subsidio:true,  subDesc:"Precios bajo paridad en Petrobras",
-    ene:4.77, cur:4.54, prev:null, changed:false,
+    ene:4.77, cur:4.53, prev:null, changed:false,
     narrativa:"El directorio de Petrobras, empresa estatal, amplió el 22 de diciembre hasta el 30 de junio de 2027 el plazo para alinear los precios del diésel y la gasolina con el mercado internacional. El diésel se vende R$ 2,28 bajo la paridad." }
 ];
 
-const REGIONAL_UPDATED = "28 dic 2026";
+const REGIONAL_UPDATED = "29 dic 2026";
 const NARRATIVAS_UPDATED = "25 dic 2026";   // Textos de cada país: los carga el HUB cada viernes
 
 function flagImg(iso, pais) {
