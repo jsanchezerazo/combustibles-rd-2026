@@ -963,7 +963,8 @@ const TRACKING_DATA = [
   { date:"2026-12-29", wti:78.91, subWk:291.0, execCum:48091.0, scenario:"alivio" },
   { date:"2026-12-30", wti:78.91, subWk:291.0, execCum:48091.0, scenario:"alivio" },
   { date:"2026-12-31", wti:78.91, subWk:291.0, execCum:48091.0, scenario:"alivio" },
-  { date:"2027-01-01", wti:78.91, subWk:291.0, execCum:48091.0, scenario:"alivio" }
+  { date:"2027-01-01", wti:78.91, subWk:291.0, execCum:48091.0, scenario:"alivio" },
+  { date:"2027-01-02", wti:78.91, subWk:234.8, execCum:48325.8, scenario:"alivio" }
 ];
 
 const MESES_ES = ["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
@@ -1127,14 +1128,14 @@ const REGIONAL_DATA = [
     ene:7.56, cur:7.03, prev:null, changed:false,
     narrativa:"El 29 de diciembre la Ursea recomendó subir 6,2 % el gasoil y hasta 1,8 % las naftas. El Poder Ejecutivo resolvió el 30 de diciembre mantener los precios en enero de 2027. La nafta súper sigue en $87,01 por litro, el gasoil 50-S en $62,79 y el supergás en $93,56 por kilo." },
   { pais:"Paraguay",    iso:"py", tipo:"No productor", subsidio:true, subDesc:"ISC 0 % en diésel y descuento",
-    ene:3.33, cur:5.02, prev:null, changed:false,
+    ene:3.33, cur:5.03, prev:null, changed:false,
     narrativa:"Desde el 1 de diciembre el ISC del diésel es 0 %. Del 23 al 26 de diciembre Petropar aplicó un descuento de G. 500 por litro en todos sus combustibles, anuncio que ABC Color atribuye al presidente Pedro Alliana." },
   { pais:"Brasil",      iso:"br", tipo:"Productor",    subsidio:true,  subDesc:"Subsidio al diésel y la gasolina",
     ene:4.77, cur:4.49, prev:null, changed:false,
     narrativa:"Petrobras informó el 14 de diciembre que recibió otros R$ 9,7 mil millones en subsidios al diésel y la gasolina, con unos R$ 28 mil millones acumulados en 2026. El subsidio al diésel es de R$ 1,12 por litro según la Medida Provisória 1.363/2026." }
 ];
 
-const REGIONAL_UPDATED = "01 ene 2027";
+const REGIONAL_UPDATED = "02 ene 2027";
 const NARRATIVAS_UPDATED = "1 ene 2027";   // Textos de cada país: los carga el HUB cada viernes
 
 function flagImg(iso, pais) {
